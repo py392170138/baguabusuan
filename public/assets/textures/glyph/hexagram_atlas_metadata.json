@@ -1,0 +1,2178 @@
+{
+  "hex_00": {
+    "id": "hex_00",
+    "name": "乾为天",
+    "king_wen_index": 1,
+    "binary_index": 63,
+    "lines_bottom_to_top": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "cell": {
+      "x": 0,
+      "y": 0,
+      "width": 512,
+      "height": 512,
+      "row": 0,
+      "col": 0
+    },
+    "uv": [
+      0.0,
+      0.0,
+      0.125,
+      0.125
+    ],
+    "uv_webgl": [
+      0.0,
+      0.875,
+      0.125,
+      1.0
+    ]
+  },
+  "hex_01": {
+    "id": "hex_01",
+    "name": "坤为地",
+    "king_wen_index": 2,
+    "binary_index": 0,
+    "lines_bottom_to_top": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "cell": {
+      "x": 512,
+      "y": 0,
+      "width": 512,
+      "height": 512,
+      "row": 0,
+      "col": 1
+    },
+    "uv": [
+      0.125,
+      0.0,
+      0.25,
+      0.125
+    ],
+    "uv_webgl": [
+      0.125,
+      0.875,
+      0.25,
+      1.0
+    ]
+  },
+  "hex_02": {
+    "id": "hex_02",
+    "name": "水雷屯",
+    "king_wen_index": 3,
+    "binary_index": 17,
+    "lines_bottom_to_top": [
+      1,
+      0,
+      0,
+      0,
+      1,
+      0
+    ],
+    "cell": {
+      "x": 1024,
+      "y": 0,
+      "width": 512,
+      "height": 512,
+      "row": 0,
+      "col": 2
+    },
+    "uv": [
+      0.25,
+      0.0,
+      0.375,
+      0.125
+    ],
+    "uv_webgl": [
+      0.25,
+      0.875,
+      0.375,
+      1.0
+    ]
+  },
+  "hex_03": {
+    "id": "hex_03",
+    "name": "山水蒙",
+    "king_wen_index": 4,
+    "binary_index": 34,
+    "lines_bottom_to_top": [
+      0,
+      1,
+      0,
+      0,
+      0,
+      1
+    ],
+    "cell": {
+      "x": 1536,
+      "y": 0,
+      "width": 512,
+      "height": 512,
+      "row": 0,
+      "col": 3
+    },
+    "uv": [
+      0.375,
+      0.0,
+      0.5,
+      0.125
+    ],
+    "uv_webgl": [
+      0.375,
+      0.875,
+      0.5,
+      1.0
+    ]
+  },
+  "hex_04": {
+    "id": "hex_04",
+    "name": "水天需",
+    "king_wen_index": 5,
+    "binary_index": 23,
+    "lines_bottom_to_top": [
+      1,
+      1,
+      1,
+      0,
+      1,
+      0
+    ],
+    "cell": {
+      "x": 2048,
+      "y": 0,
+      "width": 512,
+      "height": 512,
+      "row": 0,
+      "col": 4
+    },
+    "uv": [
+      0.5,
+      0.0,
+      0.625,
+      0.125
+    ],
+    "uv_webgl": [
+      0.5,
+      0.875,
+      0.625,
+      1.0
+    ]
+  },
+  "hex_05": {
+    "id": "hex_05",
+    "name": "天水讼",
+    "king_wen_index": 6,
+    "binary_index": 58,
+    "lines_bottom_to_top": [
+      0,
+      1,
+      0,
+      1,
+      1,
+      1
+    ],
+    "cell": {
+      "x": 2560,
+      "y": 0,
+      "width": 512,
+      "height": 512,
+      "row": 0,
+      "col": 5
+    },
+    "uv": [
+      0.625,
+      0.0,
+      0.75,
+      0.125
+    ],
+    "uv_webgl": [
+      0.625,
+      0.875,
+      0.75,
+      1.0
+    ]
+  },
+  "hex_06": {
+    "id": "hex_06",
+    "name": "地水师",
+    "king_wen_index": 7,
+    "binary_index": 2,
+    "lines_bottom_to_top": [
+      0,
+      1,
+      0,
+      0,
+      0,
+      0
+    ],
+    "cell": {
+      "x": 3072,
+      "y": 0,
+      "width": 512,
+      "height": 512,
+      "row": 0,
+      "col": 6
+    },
+    "uv": [
+      0.75,
+      0.0,
+      0.875,
+      0.125
+    ],
+    "uv_webgl": [
+      0.75,
+      0.875,
+      0.875,
+      1.0
+    ]
+  },
+  "hex_07": {
+    "id": "hex_07",
+    "name": "水地比",
+    "king_wen_index": 8,
+    "binary_index": 16,
+    "lines_bottom_to_top": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      0
+    ],
+    "cell": {
+      "x": 3584,
+      "y": 0,
+      "width": 512,
+      "height": 512,
+      "row": 0,
+      "col": 7
+    },
+    "uv": [
+      0.875,
+      0.0,
+      1.0,
+      0.125
+    ],
+    "uv_webgl": [
+      0.875,
+      0.875,
+      1.0,
+      1.0
+    ]
+  },
+  "hex_08": {
+    "id": "hex_08",
+    "name": "风天小畜",
+    "king_wen_index": 9,
+    "binary_index": 55,
+    "lines_bottom_to_top": [
+      1,
+      1,
+      1,
+      0,
+      1,
+      1
+    ],
+    "cell": {
+      "x": 0,
+      "y": 512,
+      "width": 512,
+      "height": 512,
+      "row": 1,
+      "col": 0
+    },
+    "uv": [
+      0.0,
+      0.125,
+      0.125,
+      0.25
+    ],
+    "uv_webgl": [
+      0.0,
+      0.75,
+      0.125,
+      0.875
+    ]
+  },
+  "hex_09": {
+    "id": "hex_09",
+    "name": "天泽履",
+    "king_wen_index": 10,
+    "binary_index": 59,
+    "lines_bottom_to_top": [
+      1,
+      1,
+      0,
+      1,
+      1,
+      1
+    ],
+    "cell": {
+      "x": 512,
+      "y": 512,
+      "width": 512,
+      "height": 512,
+      "row": 1,
+      "col": 1
+    },
+    "uv": [
+      0.125,
+      0.125,
+      0.25,
+      0.25
+    ],
+    "uv_webgl": [
+      0.125,
+      0.75,
+      0.25,
+      0.875
+    ]
+  },
+  "hex_10": {
+    "id": "hex_10",
+    "name": "地天泰",
+    "king_wen_index": 11,
+    "binary_index": 7,
+    "lines_bottom_to_top": [
+      1,
+      1,
+      1,
+      0,
+      0,
+      0
+    ],
+    "cell": {
+      "x": 1024,
+      "y": 512,
+      "width": 512,
+      "height": 512,
+      "row": 1,
+      "col": 2
+    },
+    "uv": [
+      0.25,
+      0.125,
+      0.375,
+      0.25
+    ],
+    "uv_webgl": [
+      0.25,
+      0.75,
+      0.375,
+      0.875
+    ]
+  },
+  "hex_11": {
+    "id": "hex_11",
+    "name": "天地否",
+    "king_wen_index": 12,
+    "binary_index": 56,
+    "lines_bottom_to_top": [
+      0,
+      0,
+      0,
+      1,
+      1,
+      1
+    ],
+    "cell": {
+      "x": 1536,
+      "y": 512,
+      "width": 512,
+      "height": 512,
+      "row": 1,
+      "col": 3
+    },
+    "uv": [
+      0.375,
+      0.125,
+      0.5,
+      0.25
+    ],
+    "uv_webgl": [
+      0.375,
+      0.75,
+      0.5,
+      0.875
+    ]
+  },
+  "hex_12": {
+    "id": "hex_12",
+    "name": "天火同人",
+    "king_wen_index": 13,
+    "binary_index": 61,
+    "lines_bottom_to_top": [
+      1,
+      0,
+      1,
+      1,
+      1,
+      1
+    ],
+    "cell": {
+      "x": 2048,
+      "y": 512,
+      "width": 512,
+      "height": 512,
+      "row": 1,
+      "col": 4
+    },
+    "uv": [
+      0.5,
+      0.125,
+      0.625,
+      0.25
+    ],
+    "uv_webgl": [
+      0.5,
+      0.75,
+      0.625,
+      0.875
+    ]
+  },
+  "hex_13": {
+    "id": "hex_13",
+    "name": "火天大有",
+    "king_wen_index": 14,
+    "binary_index": 47,
+    "lines_bottom_to_top": [
+      1,
+      1,
+      1,
+      1,
+      0,
+      1
+    ],
+    "cell": {
+      "x": 2560,
+      "y": 512,
+      "width": 512,
+      "height": 512,
+      "row": 1,
+      "col": 5
+    },
+    "uv": [
+      0.625,
+      0.125,
+      0.75,
+      0.25
+    ],
+    "uv_webgl": [
+      0.625,
+      0.75,
+      0.75,
+      0.875
+    ]
+  },
+  "hex_14": {
+    "id": "hex_14",
+    "name": "地山谦",
+    "king_wen_index": 15,
+    "binary_index": 4,
+    "lines_bottom_to_top": [
+      0,
+      0,
+      1,
+      0,
+      0,
+      0
+    ],
+    "cell": {
+      "x": 3072,
+      "y": 512,
+      "width": 512,
+      "height": 512,
+      "row": 1,
+      "col": 6
+    },
+    "uv": [
+      0.75,
+      0.125,
+      0.875,
+      0.25
+    ],
+    "uv_webgl": [
+      0.75,
+      0.75,
+      0.875,
+      0.875
+    ]
+  },
+  "hex_15": {
+    "id": "hex_15",
+    "name": "雷地豫",
+    "king_wen_index": 16,
+    "binary_index": 8,
+    "lines_bottom_to_top": [
+      0,
+      0,
+      0,
+      1,
+      0,
+      0
+    ],
+    "cell": {
+      "x": 3584,
+      "y": 512,
+      "width": 512,
+      "height": 512,
+      "row": 1,
+      "col": 7
+    },
+    "uv": [
+      0.875,
+      0.125,
+      1.0,
+      0.25
+    ],
+    "uv_webgl": [
+      0.875,
+      0.75,
+      1.0,
+      0.875
+    ]
+  },
+  "hex_16": {
+    "id": "hex_16",
+    "name": "泽雷随",
+    "king_wen_index": 17,
+    "binary_index": 25,
+    "lines_bottom_to_top": [
+      1,
+      0,
+      0,
+      1,
+      1,
+      0
+    ],
+    "cell": {
+      "x": 0,
+      "y": 1024,
+      "width": 512,
+      "height": 512,
+      "row": 2,
+      "col": 0
+    },
+    "uv": [
+      0.0,
+      0.25,
+      0.125,
+      0.375
+    ],
+    "uv_webgl": [
+      0.0,
+      0.625,
+      0.125,
+      0.75
+    ]
+  },
+  "hex_17": {
+    "id": "hex_17",
+    "name": "山风蛊",
+    "king_wen_index": 18,
+    "binary_index": 38,
+    "lines_bottom_to_top": [
+      0,
+      1,
+      1,
+      0,
+      0,
+      1
+    ],
+    "cell": {
+      "x": 512,
+      "y": 1024,
+      "width": 512,
+      "height": 512,
+      "row": 2,
+      "col": 1
+    },
+    "uv": [
+      0.125,
+      0.25,
+      0.25,
+      0.375
+    ],
+    "uv_webgl": [
+      0.125,
+      0.625,
+      0.25,
+      0.75
+    ]
+  },
+  "hex_18": {
+    "id": "hex_18",
+    "name": "地泽临",
+    "king_wen_index": 19,
+    "binary_index": 3,
+    "lines_bottom_to_top": [
+      1,
+      1,
+      0,
+      0,
+      0,
+      0
+    ],
+    "cell": {
+      "x": 1024,
+      "y": 1024,
+      "width": 512,
+      "height": 512,
+      "row": 2,
+      "col": 2
+    },
+    "uv": [
+      0.25,
+      0.25,
+      0.375,
+      0.375
+    ],
+    "uv_webgl": [
+      0.25,
+      0.625,
+      0.375,
+      0.75
+    ]
+  },
+  "hex_19": {
+    "id": "hex_19",
+    "name": "风地观",
+    "king_wen_index": 20,
+    "binary_index": 48,
+    "lines_bottom_to_top": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      1
+    ],
+    "cell": {
+      "x": 1536,
+      "y": 1024,
+      "width": 512,
+      "height": 512,
+      "row": 2,
+      "col": 3
+    },
+    "uv": [
+      0.375,
+      0.25,
+      0.5,
+      0.375
+    ],
+    "uv_webgl": [
+      0.375,
+      0.625,
+      0.5,
+      0.75
+    ]
+  },
+  "hex_20": {
+    "id": "hex_20",
+    "name": "火雷噬嗑",
+    "king_wen_index": 21,
+    "binary_index": 41,
+    "lines_bottom_to_top": [
+      1,
+      0,
+      0,
+      1,
+      0,
+      1
+    ],
+    "cell": {
+      "x": 2048,
+      "y": 1024,
+      "width": 512,
+      "height": 512,
+      "row": 2,
+      "col": 4
+    },
+    "uv": [
+      0.5,
+      0.25,
+      0.625,
+      0.375
+    ],
+    "uv_webgl": [
+      0.5,
+      0.625,
+      0.625,
+      0.75
+    ]
+  },
+  "hex_21": {
+    "id": "hex_21",
+    "name": "山火贲",
+    "king_wen_index": 22,
+    "binary_index": 37,
+    "lines_bottom_to_top": [
+      1,
+      0,
+      1,
+      0,
+      0,
+      1
+    ],
+    "cell": {
+      "x": 2560,
+      "y": 1024,
+      "width": 512,
+      "height": 512,
+      "row": 2,
+      "col": 5
+    },
+    "uv": [
+      0.625,
+      0.25,
+      0.75,
+      0.375
+    ],
+    "uv_webgl": [
+      0.625,
+      0.625,
+      0.75,
+      0.75
+    ]
+  },
+  "hex_22": {
+    "id": "hex_22",
+    "name": "山地剥",
+    "king_wen_index": 23,
+    "binary_index": 32,
+    "lines_bottom_to_top": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      1
+    ],
+    "cell": {
+      "x": 3072,
+      "y": 1024,
+      "width": 512,
+      "height": 512,
+      "row": 2,
+      "col": 6
+    },
+    "uv": [
+      0.75,
+      0.25,
+      0.875,
+      0.375
+    ],
+    "uv_webgl": [
+      0.75,
+      0.625,
+      0.875,
+      0.75
+    ]
+  },
+  "hex_23": {
+    "id": "hex_23",
+    "name": "地雷复",
+    "king_wen_index": 24,
+    "binary_index": 1,
+    "lines_bottom_to_top": [
+      1,
+      0,
+      0,
+      0,
+      0,
+      0
+    ],
+    "cell": {
+      "x": 3584,
+      "y": 1024,
+      "width": 512,
+      "height": 512,
+      "row": 2,
+      "col": 7
+    },
+    "uv": [
+      0.875,
+      0.25,
+      1.0,
+      0.375
+    ],
+    "uv_webgl": [
+      0.875,
+      0.625,
+      1.0,
+      0.75
+    ]
+  },
+  "hex_24": {
+    "id": "hex_24",
+    "name": "天雷无妄",
+    "king_wen_index": 25,
+    "binary_index": 57,
+    "lines_bottom_to_top": [
+      1,
+      0,
+      0,
+      1,
+      1,
+      1
+    ],
+    "cell": {
+      "x": 0,
+      "y": 1536,
+      "width": 512,
+      "height": 512,
+      "row": 3,
+      "col": 0
+    },
+    "uv": [
+      0.0,
+      0.375,
+      0.125,
+      0.5
+    ],
+    "uv_webgl": [
+      0.0,
+      0.5,
+      0.125,
+      0.625
+    ]
+  },
+  "hex_25": {
+    "id": "hex_25",
+    "name": "山天大畜",
+    "king_wen_index": 26,
+    "binary_index": 39,
+    "lines_bottom_to_top": [
+      1,
+      1,
+      1,
+      0,
+      0,
+      1
+    ],
+    "cell": {
+      "x": 512,
+      "y": 1536,
+      "width": 512,
+      "height": 512,
+      "row": 3,
+      "col": 1
+    },
+    "uv": [
+      0.125,
+      0.375,
+      0.25,
+      0.5
+    ],
+    "uv_webgl": [
+      0.125,
+      0.5,
+      0.25,
+      0.625
+    ]
+  },
+  "hex_26": {
+    "id": "hex_26",
+    "name": "山雷颐",
+    "king_wen_index": 27,
+    "binary_index": 33,
+    "lines_bottom_to_top": [
+      1,
+      0,
+      0,
+      0,
+      0,
+      1
+    ],
+    "cell": {
+      "x": 1024,
+      "y": 1536,
+      "width": 512,
+      "height": 512,
+      "row": 3,
+      "col": 2
+    },
+    "uv": [
+      0.25,
+      0.375,
+      0.375,
+      0.5
+    ],
+    "uv_webgl": [
+      0.25,
+      0.5,
+      0.375,
+      0.625
+    ]
+  },
+  "hex_27": {
+    "id": "hex_27",
+    "name": "泽风大过",
+    "king_wen_index": 28,
+    "binary_index": 30,
+    "lines_bottom_to_top": [
+      0,
+      1,
+      1,
+      1,
+      1,
+      0
+    ],
+    "cell": {
+      "x": 1536,
+      "y": 1536,
+      "width": 512,
+      "height": 512,
+      "row": 3,
+      "col": 3
+    },
+    "uv": [
+      0.375,
+      0.375,
+      0.5,
+      0.5
+    ],
+    "uv_webgl": [
+      0.375,
+      0.5,
+      0.5,
+      0.625
+    ]
+  },
+  "hex_28": {
+    "id": "hex_28",
+    "name": "坎为水",
+    "king_wen_index": 29,
+    "binary_index": 18,
+    "lines_bottom_to_top": [
+      0,
+      1,
+      0,
+      0,
+      1,
+      0
+    ],
+    "cell": {
+      "x": 2048,
+      "y": 1536,
+      "width": 512,
+      "height": 512,
+      "row": 3,
+      "col": 4
+    },
+    "uv": [
+      0.5,
+      0.375,
+      0.625,
+      0.5
+    ],
+    "uv_webgl": [
+      0.5,
+      0.5,
+      0.625,
+      0.625
+    ]
+  },
+  "hex_29": {
+    "id": "hex_29",
+    "name": "离为火",
+    "king_wen_index": 30,
+    "binary_index": 45,
+    "lines_bottom_to_top": [
+      1,
+      0,
+      1,
+      1,
+      0,
+      1
+    ],
+    "cell": {
+      "x": 2560,
+      "y": 1536,
+      "width": 512,
+      "height": 512,
+      "row": 3,
+      "col": 5
+    },
+    "uv": [
+      0.625,
+      0.375,
+      0.75,
+      0.5
+    ],
+    "uv_webgl": [
+      0.625,
+      0.5,
+      0.75,
+      0.625
+    ]
+  },
+  "hex_30": {
+    "id": "hex_30",
+    "name": "泽山咸",
+    "king_wen_index": 31,
+    "binary_index": 28,
+    "lines_bottom_to_top": [
+      0,
+      0,
+      1,
+      1,
+      1,
+      0
+    ],
+    "cell": {
+      "x": 3072,
+      "y": 1536,
+      "width": 512,
+      "height": 512,
+      "row": 3,
+      "col": 6
+    },
+    "uv": [
+      0.75,
+      0.375,
+      0.875,
+      0.5
+    ],
+    "uv_webgl": [
+      0.75,
+      0.5,
+      0.875,
+      0.625
+    ]
+  },
+  "hex_31": {
+    "id": "hex_31",
+    "name": "雷风恒",
+    "king_wen_index": 32,
+    "binary_index": 14,
+    "lines_bottom_to_top": [
+      0,
+      1,
+      1,
+      1,
+      0,
+      0
+    ],
+    "cell": {
+      "x": 3584,
+      "y": 1536,
+      "width": 512,
+      "height": 512,
+      "row": 3,
+      "col": 7
+    },
+    "uv": [
+      0.875,
+      0.375,
+      1.0,
+      0.5
+    ],
+    "uv_webgl": [
+      0.875,
+      0.5,
+      1.0,
+      0.625
+    ]
+  },
+  "hex_32": {
+    "id": "hex_32",
+    "name": "天山遁",
+    "king_wen_index": 33,
+    "binary_index": 60,
+    "lines_bottom_to_top": [
+      0,
+      0,
+      1,
+      1,
+      1,
+      1
+    ],
+    "cell": {
+      "x": 0,
+      "y": 2048,
+      "width": 512,
+      "height": 512,
+      "row": 4,
+      "col": 0
+    },
+    "uv": [
+      0.0,
+      0.5,
+      0.125,
+      0.625
+    ],
+    "uv_webgl": [
+      0.0,
+      0.375,
+      0.125,
+      0.5
+    ]
+  },
+  "hex_33": {
+    "id": "hex_33",
+    "name": "雷天大壮",
+    "king_wen_index": 34,
+    "binary_index": 15,
+    "lines_bottom_to_top": [
+      1,
+      1,
+      1,
+      1,
+      0,
+      0
+    ],
+    "cell": {
+      "x": 512,
+      "y": 2048,
+      "width": 512,
+      "height": 512,
+      "row": 4,
+      "col": 1
+    },
+    "uv": [
+      0.125,
+      0.5,
+      0.25,
+      0.625
+    ],
+    "uv_webgl": [
+      0.125,
+      0.375,
+      0.25,
+      0.5
+    ]
+  },
+  "hex_34": {
+    "id": "hex_34",
+    "name": "火地晋",
+    "king_wen_index": 35,
+    "binary_index": 40,
+    "lines_bottom_to_top": [
+      0,
+      0,
+      0,
+      1,
+      0,
+      1
+    ],
+    "cell": {
+      "x": 1024,
+      "y": 2048,
+      "width": 512,
+      "height": 512,
+      "row": 4,
+      "col": 2
+    },
+    "uv": [
+      0.25,
+      0.5,
+      0.375,
+      0.625
+    ],
+    "uv_webgl": [
+      0.25,
+      0.375,
+      0.375,
+      0.5
+    ]
+  },
+  "hex_35": {
+    "id": "hex_35",
+    "name": "地火明夷",
+    "king_wen_index": 36,
+    "binary_index": 5,
+    "lines_bottom_to_top": [
+      1,
+      0,
+      1,
+      0,
+      0,
+      0
+    ],
+    "cell": {
+      "x": 1536,
+      "y": 2048,
+      "width": 512,
+      "height": 512,
+      "row": 4,
+      "col": 3
+    },
+    "uv": [
+      0.375,
+      0.5,
+      0.5,
+      0.625
+    ],
+    "uv_webgl": [
+      0.375,
+      0.375,
+      0.5,
+      0.5
+    ]
+  },
+  "hex_36": {
+    "id": "hex_36",
+    "name": "风火家人",
+    "king_wen_index": 37,
+    "binary_index": 53,
+    "lines_bottom_to_top": [
+      1,
+      0,
+      1,
+      0,
+      1,
+      1
+    ],
+    "cell": {
+      "x": 2048,
+      "y": 2048,
+      "width": 512,
+      "height": 512,
+      "row": 4,
+      "col": 4
+    },
+    "uv": [
+      0.5,
+      0.5,
+      0.625,
+      0.625
+    ],
+    "uv_webgl": [
+      0.5,
+      0.375,
+      0.625,
+      0.5
+    ]
+  },
+  "hex_37": {
+    "id": "hex_37",
+    "name": "火泽睽",
+    "king_wen_index": 38,
+    "binary_index": 43,
+    "lines_bottom_to_top": [
+      1,
+      1,
+      0,
+      1,
+      0,
+      1
+    ],
+    "cell": {
+      "x": 2560,
+      "y": 2048,
+      "width": 512,
+      "height": 512,
+      "row": 4,
+      "col": 5
+    },
+    "uv": [
+      0.625,
+      0.5,
+      0.75,
+      0.625
+    ],
+    "uv_webgl": [
+      0.625,
+      0.375,
+      0.75,
+      0.5
+    ]
+  },
+  "hex_38": {
+    "id": "hex_38",
+    "name": "水山蹇",
+    "king_wen_index": 39,
+    "binary_index": 20,
+    "lines_bottom_to_top": [
+      0,
+      0,
+      1,
+      0,
+      1,
+      0
+    ],
+    "cell": {
+      "x": 3072,
+      "y": 2048,
+      "width": 512,
+      "height": 512,
+      "row": 4,
+      "col": 6
+    },
+    "uv": [
+      0.75,
+      0.5,
+      0.875,
+      0.625
+    ],
+    "uv_webgl": [
+      0.75,
+      0.375,
+      0.875,
+      0.5
+    ]
+  },
+  "hex_39": {
+    "id": "hex_39",
+    "name": "雷水解",
+    "king_wen_index": 40,
+    "binary_index": 10,
+    "lines_bottom_to_top": [
+      0,
+      1,
+      0,
+      1,
+      0,
+      0
+    ],
+    "cell": {
+      "x": 3584,
+      "y": 2048,
+      "width": 512,
+      "height": 512,
+      "row": 4,
+      "col": 7
+    },
+    "uv": [
+      0.875,
+      0.5,
+      1.0,
+      0.625
+    ],
+    "uv_webgl": [
+      0.875,
+      0.375,
+      1.0,
+      0.5
+    ]
+  },
+  "hex_40": {
+    "id": "hex_40",
+    "name": "山泽损",
+    "king_wen_index": 41,
+    "binary_index": 35,
+    "lines_bottom_to_top": [
+      1,
+      1,
+      0,
+      0,
+      0,
+      1
+    ],
+    "cell": {
+      "x": 0,
+      "y": 2560,
+      "width": 512,
+      "height": 512,
+      "row": 5,
+      "col": 0
+    },
+    "uv": [
+      0.0,
+      0.625,
+      0.125,
+      0.75
+    ],
+    "uv_webgl": [
+      0.0,
+      0.25,
+      0.125,
+      0.375
+    ]
+  },
+  "hex_41": {
+    "id": "hex_41",
+    "name": "风雷益",
+    "king_wen_index": 42,
+    "binary_index": 49,
+    "lines_bottom_to_top": [
+      1,
+      0,
+      0,
+      0,
+      1,
+      1
+    ],
+    "cell": {
+      "x": 512,
+      "y": 2560,
+      "width": 512,
+      "height": 512,
+      "row": 5,
+      "col": 1
+    },
+    "uv": [
+      0.125,
+      0.625,
+      0.25,
+      0.75
+    ],
+    "uv_webgl": [
+      0.125,
+      0.25,
+      0.25,
+      0.375
+    ]
+  },
+  "hex_42": {
+    "id": "hex_42",
+    "name": "泽天夬",
+    "king_wen_index": 43,
+    "binary_index": 31,
+    "lines_bottom_to_top": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      0
+    ],
+    "cell": {
+      "x": 1024,
+      "y": 2560,
+      "width": 512,
+      "height": 512,
+      "row": 5,
+      "col": 2
+    },
+    "uv": [
+      0.25,
+      0.625,
+      0.375,
+      0.75
+    ],
+    "uv_webgl": [
+      0.25,
+      0.25,
+      0.375,
+      0.375
+    ]
+  },
+  "hex_43": {
+    "id": "hex_43",
+    "name": "天风姤",
+    "king_wen_index": 44,
+    "binary_index": 62,
+    "lines_bottom_to_top": [
+      0,
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "cell": {
+      "x": 1536,
+      "y": 2560,
+      "width": 512,
+      "height": 512,
+      "row": 5,
+      "col": 3
+    },
+    "uv": [
+      0.375,
+      0.625,
+      0.5,
+      0.75
+    ],
+    "uv_webgl": [
+      0.375,
+      0.25,
+      0.5,
+      0.375
+    ]
+  },
+  "hex_44": {
+    "id": "hex_44",
+    "name": "泽地萃",
+    "king_wen_index": 45,
+    "binary_index": 24,
+    "lines_bottom_to_top": [
+      0,
+      0,
+      0,
+      1,
+      1,
+      0
+    ],
+    "cell": {
+      "x": 2048,
+      "y": 2560,
+      "width": 512,
+      "height": 512,
+      "row": 5,
+      "col": 4
+    },
+    "uv": [
+      0.5,
+      0.625,
+      0.625,
+      0.75
+    ],
+    "uv_webgl": [
+      0.5,
+      0.25,
+      0.625,
+      0.375
+    ]
+  },
+  "hex_45": {
+    "id": "hex_45",
+    "name": "地风升",
+    "king_wen_index": 46,
+    "binary_index": 6,
+    "lines_bottom_to_top": [
+      0,
+      1,
+      1,
+      0,
+      0,
+      0
+    ],
+    "cell": {
+      "x": 2560,
+      "y": 2560,
+      "width": 512,
+      "height": 512,
+      "row": 5,
+      "col": 5
+    },
+    "uv": [
+      0.625,
+      0.625,
+      0.75,
+      0.75
+    ],
+    "uv_webgl": [
+      0.625,
+      0.25,
+      0.75,
+      0.375
+    ]
+  },
+  "hex_46": {
+    "id": "hex_46",
+    "name": "泽水困",
+    "king_wen_index": 47,
+    "binary_index": 26,
+    "lines_bottom_to_top": [
+      0,
+      1,
+      0,
+      1,
+      1,
+      0
+    ],
+    "cell": {
+      "x": 3072,
+      "y": 2560,
+      "width": 512,
+      "height": 512,
+      "row": 5,
+      "col": 6
+    },
+    "uv": [
+      0.75,
+      0.625,
+      0.875,
+      0.75
+    ],
+    "uv_webgl": [
+      0.75,
+      0.25,
+      0.875,
+      0.375
+    ]
+  },
+  "hex_47": {
+    "id": "hex_47",
+    "name": "水风井",
+    "king_wen_index": 48,
+    "binary_index": 22,
+    "lines_bottom_to_top": [
+      0,
+      1,
+      1,
+      0,
+      1,
+      0
+    ],
+    "cell": {
+      "x": 3584,
+      "y": 2560,
+      "width": 512,
+      "height": 512,
+      "row": 5,
+      "col": 7
+    },
+    "uv": [
+      0.875,
+      0.625,
+      1.0,
+      0.75
+    ],
+    "uv_webgl": [
+      0.875,
+      0.25,
+      1.0,
+      0.375
+    ]
+  },
+  "hex_48": {
+    "id": "hex_48",
+    "name": "泽火革",
+    "king_wen_index": 49,
+    "binary_index": 29,
+    "lines_bottom_to_top": [
+      1,
+      0,
+      1,
+      1,
+      1,
+      0
+    ],
+    "cell": {
+      "x": 0,
+      "y": 3072,
+      "width": 512,
+      "height": 512,
+      "row": 6,
+      "col": 0
+    },
+    "uv": [
+      0.0,
+      0.75,
+      0.125,
+      0.875
+    ],
+    "uv_webgl": [
+      0.0,
+      0.125,
+      0.125,
+      0.25
+    ]
+  },
+  "hex_49": {
+    "id": "hex_49",
+    "name": "火风鼎",
+    "king_wen_index": 50,
+    "binary_index": 46,
+    "lines_bottom_to_top": [
+      0,
+      1,
+      1,
+      1,
+      0,
+      1
+    ],
+    "cell": {
+      "x": 512,
+      "y": 3072,
+      "width": 512,
+      "height": 512,
+      "row": 6,
+      "col": 1
+    },
+    "uv": [
+      0.125,
+      0.75,
+      0.25,
+      0.875
+    ],
+    "uv_webgl": [
+      0.125,
+      0.125,
+      0.25,
+      0.25
+    ]
+  },
+  "hex_50": {
+    "id": "hex_50",
+    "name": "震为雷",
+    "king_wen_index": 51,
+    "binary_index": 9,
+    "lines_bottom_to_top": [
+      1,
+      0,
+      0,
+      1,
+      0,
+      0
+    ],
+    "cell": {
+      "x": 1024,
+      "y": 3072,
+      "width": 512,
+      "height": 512,
+      "row": 6,
+      "col": 2
+    },
+    "uv": [
+      0.25,
+      0.75,
+      0.375,
+      0.875
+    ],
+    "uv_webgl": [
+      0.25,
+      0.125,
+      0.375,
+      0.25
+    ]
+  },
+  "hex_51": {
+    "id": "hex_51",
+    "name": "艮为山",
+    "king_wen_index": 52,
+    "binary_index": 36,
+    "lines_bottom_to_top": [
+      0,
+      0,
+      1,
+      0,
+      0,
+      1
+    ],
+    "cell": {
+      "x": 1536,
+      "y": 3072,
+      "width": 512,
+      "height": 512,
+      "row": 6,
+      "col": 3
+    },
+    "uv": [
+      0.375,
+      0.75,
+      0.5,
+      0.875
+    ],
+    "uv_webgl": [
+      0.375,
+      0.125,
+      0.5,
+      0.25
+    ]
+  },
+  "hex_52": {
+    "id": "hex_52",
+    "name": "风山渐",
+    "king_wen_index": 53,
+    "binary_index": 52,
+    "lines_bottom_to_top": [
+      0,
+      0,
+      1,
+      0,
+      1,
+      1
+    ],
+    "cell": {
+      "x": 2048,
+      "y": 3072,
+      "width": 512,
+      "height": 512,
+      "row": 6,
+      "col": 4
+    },
+    "uv": [
+      0.5,
+      0.75,
+      0.625,
+      0.875
+    ],
+    "uv_webgl": [
+      0.5,
+      0.125,
+      0.625,
+      0.25
+    ]
+  },
+  "hex_53": {
+    "id": "hex_53",
+    "name": "雷泽归妹",
+    "king_wen_index": 54,
+    "binary_index": 11,
+    "lines_bottom_to_top": [
+      1,
+      1,
+      0,
+      1,
+      0,
+      0
+    ],
+    "cell": {
+      "x": 2560,
+      "y": 3072,
+      "width": 512,
+      "height": 512,
+      "row": 6,
+      "col": 5
+    },
+    "uv": [
+      0.625,
+      0.75,
+      0.75,
+      0.875
+    ],
+    "uv_webgl": [
+      0.625,
+      0.125,
+      0.75,
+      0.25
+    ]
+  },
+  "hex_54": {
+    "id": "hex_54",
+    "name": "雷火丰",
+    "king_wen_index": 55,
+    "binary_index": 13,
+    "lines_bottom_to_top": [
+      1,
+      0,
+      1,
+      1,
+      0,
+      0
+    ],
+    "cell": {
+      "x": 3072,
+      "y": 3072,
+      "width": 512,
+      "height": 512,
+      "row": 6,
+      "col": 6
+    },
+    "uv": [
+      0.75,
+      0.75,
+      0.875,
+      0.875
+    ],
+    "uv_webgl": [
+      0.75,
+      0.125,
+      0.875,
+      0.25
+    ]
+  },
+  "hex_55": {
+    "id": "hex_55",
+    "name": "火山旅",
+    "king_wen_index": 56,
+    "binary_index": 44,
+    "lines_bottom_to_top": [
+      0,
+      0,
+      1,
+      1,
+      0,
+      1
+    ],
+    "cell": {
+      "x": 3584,
+      "y": 3072,
+      "width": 512,
+      "height": 512,
+      "row": 6,
+      "col": 7
+    },
+    "uv": [
+      0.875,
+      0.75,
+      1.0,
+      0.875
+    ],
+    "uv_webgl": [
+      0.875,
+      0.125,
+      1.0,
+      0.25
+    ]
+  },
+  "hex_56": {
+    "id": "hex_56",
+    "name": "巽为风",
+    "king_wen_index": 57,
+    "binary_index": 54,
+    "lines_bottom_to_top": [
+      0,
+      1,
+      1,
+      0,
+      1,
+      1
+    ],
+    "cell": {
+      "x": 0,
+      "y": 3584,
+      "width": 512,
+      "height": 512,
+      "row": 7,
+      "col": 0
+    },
+    "uv": [
+      0.0,
+      0.875,
+      0.125,
+      1.0
+    ],
+    "uv_webgl": [
+      0.0,
+      0.0,
+      0.125,
+      0.125
+    ]
+  },
+  "hex_57": {
+    "id": "hex_57",
+    "name": "兑为泽",
+    "king_wen_index": 58,
+    "binary_index": 27,
+    "lines_bottom_to_top": [
+      1,
+      1,
+      0,
+      1,
+      1,
+      0
+    ],
+    "cell": {
+      "x": 512,
+      "y": 3584,
+      "width": 512,
+      "height": 512,
+      "row": 7,
+      "col": 1
+    },
+    "uv": [
+      0.125,
+      0.875,
+      0.25,
+      1.0
+    ],
+    "uv_webgl": [
+      0.125,
+      0.0,
+      0.25,
+      0.125
+    ]
+  },
+  "hex_58": {
+    "id": "hex_58",
+    "name": "风水涣",
+    "king_wen_index": 59,
+    "binary_index": 50,
+    "lines_bottom_to_top": [
+      0,
+      1,
+      0,
+      0,
+      1,
+      1
+    ],
+    "cell": {
+      "x": 1024,
+      "y": 3584,
+      "width": 512,
+      "height": 512,
+      "row": 7,
+      "col": 2
+    },
+    "uv": [
+      0.25,
+      0.875,
+      0.375,
+      1.0
+    ],
+    "uv_webgl": [
+      0.25,
+      0.0,
+      0.375,
+      0.125
+    ]
+  },
+  "hex_59": {
+    "id": "hex_59",
+    "name": "水泽节",
+    "king_wen_index": 60,
+    "binary_index": 19,
+    "lines_bottom_to_top": [
+      1,
+      1,
+      0,
+      0,
+      1,
+      0
+    ],
+    "cell": {
+      "x": 1536,
+      "y": 3584,
+      "width": 512,
+      "height": 512,
+      "row": 7,
+      "col": 3
+    },
+    "uv": [
+      0.375,
+      0.875,
+      0.5,
+      1.0
+    ],
+    "uv_webgl": [
+      0.375,
+      0.0,
+      0.5,
+      0.125
+    ]
+  },
+  "hex_60": {
+    "id": "hex_60",
+    "name": "风泽中孚",
+    "king_wen_index": 61,
+    "binary_index": 51,
+    "lines_bottom_to_top": [
+      1,
+      1,
+      0,
+      0,
+      1,
+      1
+    ],
+    "cell": {
+      "x": 2048,
+      "y": 3584,
+      "width": 512,
+      "height": 512,
+      "row": 7,
+      "col": 4
+    },
+    "uv": [
+      0.5,
+      0.875,
+      0.625,
+      1.0
+    ],
+    "uv_webgl": [
+      0.5,
+      0.0,
+      0.625,
+      0.125
+    ]
+  },
+  "hex_61": {
+    "id": "hex_61",
+    "name": "雷山小过",
+    "king_wen_index": 62,
+    "binary_index": 12,
+    "lines_bottom_to_top": [
+      0,
+      0,
+      1,
+      1,
+      0,
+      0
+    ],
+    "cell": {
+      "x": 2560,
+      "y": 3584,
+      "width": 512,
+      "height": 512,
+      "row": 7,
+      "col": 5
+    },
+    "uv": [
+      0.625,
+      0.875,
+      0.75,
+      1.0
+    ],
+    "uv_webgl": [
+      0.625,
+      0.0,
+      0.75,
+      0.125
+    ]
+  },
+  "hex_62": {
+    "id": "hex_62",
+    "name": "水火既济",
+    "king_wen_index": 63,
+    "binary_index": 21,
+    "lines_bottom_to_top": [
+      1,
+      0,
+      1,
+      0,
+      1,
+      0
+    ],
+    "cell": {
+      "x": 3072,
+      "y": 3584,
+      "width": 512,
+      "height": 512,
+      "row": 7,
+      "col": 6
+    },
+    "uv": [
+      0.75,
+      0.875,
+      0.875,
+      1.0
+    ],
+    "uv_webgl": [
+      0.75,
+      0.0,
+      0.875,
+      0.125
+    ]
+  },
+  "hex_63": {
+    "id": "hex_63",
+    "name": "火水未济",
+    "king_wen_index": 64,
+    "binary_index": 42,
+    "lines_bottom_to_top": [
+      0,
+      1,
+      0,
+      1,
+      0,
+      1
+    ],
+    "cell": {
+      "x": 3584,
+      "y": 3584,
+      "width": 512,
+      "height": 512,
+      "row": 7,
+      "col": 7
+    },
+    "uv": [
+      0.875,
+      0.875,
+      1.0,
+      1.0
+    ],
+    "uv_webgl": [
+      0.875,
+      0.0,
+      1.0,
+      0.125
+    ]
+  }
+}

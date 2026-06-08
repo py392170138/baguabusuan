@@ -1,0 +1,405 @@
+/* 青铜卦书 — 解卦结果阅读页。复用既有黑金青铜朱砂色板;无 3D/视频;动效仅 opacity/transform。 */
+
+.page {
+  position: fixed;
+  inset: 0;
+  z-index: 40;
+  overflow-y: auto;
+  overflow-x: hidden;
+  color: rgba(248, 230, 190, 0.92);
+  background:
+    radial-gradient(circle at 50% -10%, rgba(150, 100, 40, 0.1), transparent 55%),
+    linear-gradient(180deg, rgba(1, 1, 1, 0.4), #030201 70%),
+    #030201;
+  font-family: inherit;
+  animation: pageFade 420ms ease both;
+}
+.page::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  opacity: 0.06;
+  background:
+    linear-gradient(90deg, rgba(201, 147, 61, 0.12) 0 1px, transparent 1px 100%),
+    linear-gradient(180deg, rgba(201, 147, 61, 0.08) 0 1px, transparent 1px 100%);
+  background-size: 80px 80px;
+  mix-blend-mode: screen;
+}
+
+/* ---------- header ---------- */
+.header {
+  position: sticky;
+  top: 0;
+  z-index: 5;
+  height: 72px;
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  align-items: center;
+  padding: 0 clamp(20px, 3vw, 48px);
+  border-bottom: 1px solid rgba(202, 153, 72, 0.34);
+  background: linear-gradient(180deg, rgba(17, 13, 8, 0.94), rgba(3, 2, 1, 0.86));
+  backdrop-filter: none;
+}
+.headerCenter {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2px;
+}
+.headerTitle {
+  font-size: clamp(20px, 2.4vw, 30px);
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  color: #f8e4a4;
+  text-shadow: 0 0 22px rgba(226, 168, 74, 0.5);
+}
+.headerSub {
+  font-size: 13px;
+  letter-spacing: 0.18em;
+  color: rgba(235, 213, 170, 0.62);
+}
+.ghostBtn {
+  appearance: none;
+  font: inherit;
+  cursor: pointer;
+  padding: 9px 18px;
+  border-radius: 6px;
+  border: 1px solid rgba(202, 153, 72, 0.42);
+  background: linear-gradient(180deg, rgba(28, 18, 9, 0.7), rgba(10, 6, 3, 0.8));
+  color: rgba(245, 214, 150, 0.92);
+  font-size: 14px;
+  letter-spacing: 0.08em;
+  transition: transform 160ms ease, border-color 160ms ease, color 160ms ease;
+}
+.ghostBtn:hover {
+  transform: translateY(-1px);
+  border-color: rgba(226, 168, 74, 0.7);
+  color: #ffe9bd;
+}
+.backBtn { justify-self: start; }
+.recastBtn {
+  justify-self: end;
+  border-color: rgba(197, 64, 42, 0.6);
+  color: rgba(255, 214, 180, 0.94);
+}
+.recastBtn:hover { border-color: rgba(234, 115, 48, 0.85); }
+
+/* ---------- columns ---------- */
+.columns {
+  display: grid;
+  gap: clamp(16px, 2vw, 30px);
+  grid-template-columns: clamp(240px, 22vw, 320px) minmax(420px, 1fr) clamp(260px, 24vw, 360px);
+  align-items: start;
+  padding: clamp(20px, 2.6vw, 38px) clamp(20px, 3vw, 48px) 8px;
+}
+
+.resultPanel {
+  position: relative;
+  border: 1px solid rgba(202, 153, 72, 0.32);
+  border-radius: 8px;
+  background:
+    radial-gradient(circle at 50% 0%, rgba(211, 151, 62, 0.1), transparent 38%),
+    linear-gradient(180deg, rgba(17, 13, 8, 0.92), rgba(3, 2, 1, 0.9));
+  box-shadow: 0 18px 48px rgba(0, 0, 0, 0.45), inset 0 0 0 1px rgba(255, 220, 150, 0.05);
+  animation: panelRise 520ms ease both;
+}
+.col2 { animation-delay: 90ms; }
+.col3 { animation-delay: 180ms; }
+
+.panelHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  padding: 18px 20px 14px;
+  border-bottom: 1px solid rgba(202, 153, 72, 0.2);
+}
+.panelHeader h2 {
+  margin: 0;
+  font-size: 19px;
+  font-weight: 600;
+  letter-spacing: 0.12em;
+  color: rgba(237, 190, 103, 0.96);
+}
+.panelHeader span {
+  font-size: 12px;
+  color: rgba(235, 213, 170, 0.55);
+}
+
+/* ---------- 六爻 panel ---------- */
+.yaoList {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding: 18px 20px;
+}
+.yaoRow {
+  display: grid;
+  grid-template-columns: 46px 1fr 16px;
+  align-items: center;
+  gap: 12px;
+}
+.yaoLabel {
+  font-size: 14px;
+  color: rgba(237, 207, 150, 0.82);
+  letter-spacing: 0.06em;
+}
+.yaoBar {
+  display: flex;
+  gap: 10px;
+  height: 11px;
+}
+.yaoBar i {
+  display: block;
+  height: 100%;
+  border-radius: 3px;
+  background: linear-gradient(180deg, #fff1cb 0%, #e8bb66 42%, #ba852f 74%, #875720 100%);
+  box-shadow: 0 0 8px rgba(226, 168, 74, 0.32), inset 0 1px 0 rgba(255, 246, 218, 0.6);
+}
+.yaoBar[data-type="yang"] i { width: 100%; }
+.yaoBar[data-type="yin"] i { width: calc(50% - 5px); }
+.yaoRow[data-moving="true"] .yaoBar i {
+  background: linear-gradient(180deg, #ffe1af, #ea7330 55%, #b5371a);
+  box-shadow: 0 0 12px rgba(216, 82, 31, 0.6);
+}
+.movingDot {
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background: radial-gradient(circle, #ff8a4d, #a13a25);
+  box-shadow: 0 0 10px rgba(216, 82, 31, 0.8);
+  justify-self: center;
+}
+.yaoLegend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  padding: 4px 20px 18px;
+  font-size: 12px;
+  color: rgba(228, 198, 138, 0.6);
+}
+
+/* ---------- main hexagram card ---------- */
+.mainHexagramCard {
+  display: grid;
+  justify-items: center;
+  gap: clamp(14px, 2vh, 26px);
+  padding: clamp(28px, 4vh, 56px) 28px clamp(24px, 3vh, 44px);
+  text-align: center;
+}
+.mainName {
+  font-size: clamp(34px, 5vw, 60px);
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  color: #f8e4a4;
+  text-shadow: 0 0 30px rgba(226, 168, 74, 0.55), 0 0 70px rgba(216, 82, 31, 0.3);
+}
+.mainMeta {
+  font-size: 14px;
+  letter-spacing: 0.2em;
+  color: rgba(237, 190, 103, 0.8);
+}
+.trigramPair {
+  display: flex;
+  gap: clamp(28px, 6vw, 72px);
+  align-items: flex-start;
+}
+.trigramCell {
+  display: grid;
+  justify-items: center;
+  gap: 6px;
+}
+.trigramSymbol {
+  font-size: clamp(40px, 6vw, 64px);
+  line-height: 1;
+  color: #e8c878;
+  text-shadow: 0 0 18px rgba(226, 168, 74, 0.5);
+}
+.trigramCaption {
+  font-size: 13px;
+  letter-spacing: 0.1em;
+  color: rgba(235, 213, 170, 0.66);
+}
+.trigramRole {
+  font-size: 11px;
+  letter-spacing: 0.18em;
+  color: rgba(228, 198, 138, 0.5);
+}
+.mainGlyph { margin-top: 4px; }
+.mainSummary {
+  max-width: 46ch;
+  line-height: 1.95;
+  font-size: clamp(14px, 1.4vw, 17px);
+  color: rgba(241, 225, 192, 0.84);
+}
+
+/* ---------- derivation chain ---------- */
+.chain {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 18px 20px;
+}
+.chainItem {
+  display: grid;
+  grid-template-columns: 64px 1fr;
+  gap: 14px;
+  align-items: center;
+  padding: 12px;
+  border: 1px solid rgba(202, 153, 72, 0.18);
+  border-radius: 6px;
+  background: linear-gradient(180deg, rgba(28, 18, 9, 0.45), rgba(8, 6, 4, 0.4));
+}
+.chainLabel {
+  font-size: 13px;
+  letter-spacing: 0.12em;
+  color: rgba(228, 198, 138, 0.66);
+}
+.chainName {
+  font-size: 19px;
+  font-weight: 600;
+  color: rgba(245, 214, 150, 0.95);
+}
+.chainArrow {
+  text-align: center;
+  color: rgba(226, 168, 74, 0.6);
+  font-size: 16px;
+  line-height: 1;
+}
+.chainNote {
+  padding: 16px 12px;
+  text-align: center;
+  font-size: 14px;
+  letter-spacing: 0.08em;
+  color: rgba(235, 213, 170, 0.7);
+  border: 1px dashed rgba(202, 153, 72, 0.32);
+  border-radius: 6px;
+}
+
+/* ---------- detail tabs ---------- */
+.detail {
+  margin: clamp(8px, 1.4vw, 18px) clamp(20px, 3vw, 48px) clamp(28px, 4vw, 56px);
+  border: 1px solid rgba(202, 153, 72, 0.28);
+  border-radius: 10px;
+  background: linear-gradient(180deg, rgba(13, 9, 5, 0.82), rgba(3, 2, 1, 0.86));
+  animation: panelRise 520ms ease both;
+  animation-delay: 240ms;
+}
+.tabBar {
+  display: flex;
+  gap: 2px;
+  padding: 0 clamp(12px, 2vw, 24px);
+  border-bottom: 1px solid rgba(202, 153, 72, 0.28);
+  overflow-x: auto;
+}
+.tab {
+  appearance: none;
+  background: none;
+  font: inherit;
+  cursor: pointer;
+  white-space: nowrap;
+  padding: 15px 22px;
+  color: rgba(235, 213, 170, 0.58);
+  font-size: 15px;
+  letter-spacing: 0.14em;
+  border: none;
+  border-bottom: 2px solid transparent;
+  transition: color 160ms ease;
+}
+.tab:hover { color: rgba(245, 214, 150, 0.85); }
+.tab[data-active="true"] {
+  color: #f8e4a4;
+  border-bottom-color: #ea7330;
+  text-shadow: 0 0 14px rgba(226, 168, 74, 0.4);
+}
+.tabBody {
+  padding: clamp(20px, 2.4vw, 34px);
+  max-width: 82ch;
+  animation: bodyFade 220ms ease both;
+}
+.tabBody p {
+  margin: 0 0 14px;
+  line-height: 1.95;
+  font-size: clamp(14px, 1.35vw, 16px);
+  color: rgba(241, 225, 192, 0.84);
+}
+.tabBody p:last-child { margin-bottom: 0; }
+
+.changeChain { font-size: clamp(16px, 1.8vw, 22px); letter-spacing: 0.06em; }
+.emphGold { color: #f8e4a4; font-weight: 700; }
+.emphCinnabar { color: #ea7330; font-weight: 700; text-shadow: 0 0 14px rgba(216, 82, 31, 0.45); }
+
+.keyPoint {
+  margin-bottom: 18px;
+  padding-bottom: 16px;
+  border-bottom: 1px solid rgba(202, 153, 72, 0.16);
+}
+.keyPoint:last-child { margin-bottom: 0; padding-bottom: 0; border-bottom: none; }
+.keyHead {
+  display: flex;
+  align-items: baseline;
+  gap: 12px;
+  margin-bottom: 8px;
+}
+.keyLabel {
+  font-size: 20px;
+  font-weight: 700;
+  color: #ea7330;
+  text-shadow: 0 0 16px rgba(216, 82, 31, 0.5);
+  letter-spacing: 0.08em;
+}
+.keyPos {
+  font-size: 13px;
+  letter-spacing: 0.12em;
+  color: rgba(228, 198, 138, 0.62);
+}
+
+.sourceBlock { margin-bottom: 20px; }
+.sourceBlock:last-child { margin-bottom: 0; }
+.sourceLabel {
+  font-size: 13px;
+  letter-spacing: 0.22em;
+  color: rgba(226, 168, 74, 0.7);
+  margin-bottom: 8px;
+}
+.sourceText {
+  line-height: 2.1;
+  font-size: clamp(15px, 1.6vw, 19px);
+  color: rgba(245, 226, 188, 0.9);
+  letter-spacing: 0.04em;
+}
+.sourceMuted { color: rgba(228, 198, 138, 0.45); font-size: 14px; }
+
+.emptyState {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 18px;
+  margin: 30vh auto 0;
+  color: rgba(235, 213, 170, 0.7);
+  font-size: 16px;
+}
+
+@keyframes pageFade { from { opacity: 0; } to { opacity: 1; } }
+@keyframes panelRise { from { opacity: 0; transform: translateY(12px); } to { opacity: 1; transform: none; } }
+@keyframes bodyFade { from { opacity: 0; } to { opacity: 1; } }
+
+@media (prefers-reduced-motion: reduce) {
+  .page, .resultPanel, .detail, .tabBody { animation: none; }
+}
+
+/* ---------- mobile ---------- */
+@media (max-width: 960px) {
+  .columns {
+    grid-template-columns: 1fr;
+    gap: 14px;
+  }
+  .mainHexagramCard { order: -1; }
+  .headerSub { display: none; }
+  .header { grid-template-columns: auto 1fr auto; }
+  .ghostBtn { padding: 8px 12px; font-size: 13px; }
+}
+@media (max-width: 560px) {
+  .mainName { font-size: 34px; }
+  .tab { padding: 13px 14px; font-size: 14px; }
+}

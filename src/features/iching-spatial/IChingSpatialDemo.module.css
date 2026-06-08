@@ -1,0 +1,972 @@
+.root {
+  position: relative;
+  width: 100%;
+  min-height: 100dvh;
+  overflow: hidden;
+  color: rgba(248, 230, 190, 0.92);
+  background:
+    linear-gradient(180deg, rgba(1, 1, 1, 0.3), #030201 68%),
+    #030201;
+  isolation: isolate;
+}
+
+.root::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  pointer-events: none;
+  background:
+    linear-gradient(90deg, rgba(201, 147, 61, 0.12) 0 1px, transparent 1px 100%),
+    linear-gradient(180deg, rgba(201, 147, 61, 0.08) 0 1px, transparent 1px 100%);
+  background-size: 80px 80px;
+  opacity: 0.08;
+  mix-blend-mode: screen;
+}
+
+.root::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 3;
+  pointer-events: none;
+  background:
+    linear-gradient(90deg, rgba(0, 0, 0, 0.58), transparent 22%, transparent 78%, rgba(0, 0, 0, 0.58)),
+    linear-gradient(180deg, rgba(0, 0, 0, 0.14), transparent 42%, rgba(0, 0, 0, 0.52));
+}
+
+.wujiBackground,
+.entryVideo {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  pointer-events: none;
+}
+
+.wujiBackground {
+  opacity: 0.86;
+  filter: contrast(1.12) brightness(0.68) saturate(0.88);
+}
+
+.entryVideo {
+  z-index: 2;
+  opacity: 0;
+  transition: opacity 900ms ease;
+  filter: contrast(1.1) brightness(0.68) saturate(0.86);
+}
+
+.entryVideo[data-visible="true"] {
+  opacity: 0.78;
+}
+
+.canvasLayer {
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+}
+
+.ritualPointerCanvas {
+  position: absolute;
+  inset: 0;
+  z-index: 4;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  mix-blend-mode: screen;
+  opacity: 0.92;
+}
+
+.uiLayer {
+  position: absolute;
+  inset: 0;
+  z-index: 5;
+  display: grid;
+  grid-template-columns: clamp(232px, 16vw, 304px) minmax(460px, 1fr) clamp(232px, 16vw, 304px);
+  gap: clamp(18px, 2vw, 34px);
+  padding: 28px clamp(28px, 3vw, 56px) 112px;
+  pointer-events: none;
+}
+
+.leftSafeZone,
+.rightSafeZone {
+  align-self: center;
+  width: 100%;
+  min-width: 0;
+  max-height: calc(100dvh - 152px);
+  overflow: auto;
+  pointer-events: auto;
+}
+
+.leftSafeZone {
+  justify-self: start;
+}
+
+.rightSafeZone {
+  justify-self: end;
+}
+
+.centerSafeZone {
+  min-width: 0;
+  pointer-events: none;
+}
+
+.panel {
+  position: relative;
+  overflow: hidden;
+  width: 100%;
+  border: 1px solid rgba(202, 153, 72, 0.34);
+  border-radius: 6px;
+  background:
+    radial-gradient(circle at 50% 0%, rgba(211, 151, 62, 0.12), transparent 34%),
+    linear-gradient(180deg, rgba(17, 13, 8, 0.78), rgba(2, 2, 1, 0.68)),
+    rgba(5, 4, 3, 0.68);
+  box-shadow:
+    0 18px 48px rgba(0, 0, 0, 0.42),
+    inset 0 0 0 1px rgba(255, 220, 150, 0.06);
+  backdrop-filter: blur(12px);
+}
+
+.panel::before {
+  content: "";
+  position: absolute;
+  inset: 10px;
+  border: 1px solid rgba(202, 153, 72, 0.18);
+  border-radius: 4px;
+  pointer-events: none;
+}
+
+.panel::after {
+  content: "";
+  position: absolute;
+  inset: 16px 18px auto;
+  height: 22px;
+  pointer-events: none;
+  opacity: 0.42;
+  background:
+    linear-gradient(90deg, rgba(219, 162, 72, 0.7), transparent 18% 82%, rgba(219, 162, 72, 0.7)),
+    radial-gradient(circle at 0 50%, rgba(219, 162, 72, 0.85) 0 2px, transparent 3px),
+    radial-gradient(circle at 100% 50%, rgba(219, 162, 72, 0.85) 0 2px, transparent 3px);
+}
+
+.panelHeader {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 22px 22px 16px;
+  border-bottom: 1px solid rgba(202, 153, 72, 0.2);
+}
+
+.panelHeader h2 {
+  margin: 0;
+  font-size: 22px;
+  line-height: 1.2;
+  font-weight: 600;
+  color: rgba(237, 190, 103, 0.96);
+}
+
+.panelHeader span {
+  min-width: 0;
+  font-size: 12px;
+  color: rgba(235, 213, 170, 0.62);
+  white-space: nowrap;
+}
+
+.panelText {
+  margin: 0;
+  padding: 16px 22px 22px;
+  color: rgba(241, 225, 192, 0.72);
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+.yaoList {
+  padding: 14px 18px 0;
+}
+
+.yaoRow {
+  display: grid;
+  grid-template-columns: 44px minmax(92px, 1fr) 72px;
+  align-items: center;
+  min-height: 58px;
+  gap: 12px;
+  border-bottom: 1px solid rgba(202, 153, 72, 0.14);
+}
+
+.yaoRow[data-active="true"] {
+  background: linear-gradient(90deg, rgba(180, 59, 38, 0.14), transparent);
+}
+
+.yaoLabel {
+  color: rgba(237, 190, 103, 0.9);
+  font-size: 14px;
+}
+
+.yaoMeta {
+  color: rgba(239, 218, 178, 0.54);
+  font-size: 11px;
+  text-align: right;
+  white-space: nowrap;
+}
+
+.yaoMark {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+  height: 24px;
+  opacity: 0.35;
+  transition: opacity 260ms ease, transform 260ms ease;
+}
+
+.yaoRow[data-filled="true"] .yaoMark {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.yaoMark i {
+  display: block;
+  width: 100%;
+  height: 11px;
+  border-radius: 3px;
+  background: linear-gradient(180deg, #fff1cb 0%, #e8bb66 40%, #ba852f 72%, #855420 100%);
+  box-shadow:
+    0 0 16px rgba(226, 168, 74, 0.4),
+    inset 0 1px 0 rgba(255, 246, 218, 0.78),
+    inset 0 -2px 3px rgba(58, 31, 10, 0.55);
+}
+
+.yaoMark[data-type="yin"] i {
+  width: 42%;
+}
+
+.yaoMark[data-type="empty"] i {
+  height: 7px;
+  background: rgba(202, 153, 72, 0.16);
+  box-shadow: none;
+}
+
+.yaoMark[data-moving="true"] i {
+  background: linear-gradient(180deg, #ffe1af 0%, #ea7330 55%, #b5371a 100%);
+  box-shadow: 0 0 22px rgba(216, 82, 31, 0.72), inset 0 1px 0 rgba(255, 226, 184, 0.7);
+}
+
+.yaoRow[data-active="true"] .yaoMark i {
+  animation: yaoActiveSweep 1.25s ease-in-out infinite;
+}
+
+@keyframes yaoActiveSweep {
+  0%, 100% { filter: brightness(1); }
+  50% { filter: brightness(1.5); }
+}
+
+/* shared gold hexagram glyph (6 stacked yao bars) */
+.yaoGlyph {
+  display: inline-flex;
+  flex-direction: column;
+  justify-content: center;
+  flex: 0 0 auto;
+  --w: 92px;
+  --h: 8px;
+  --vg: 7px;
+  width: var(--w);
+  gap: var(--vg);
+}
+
+.yaoGlyph[data-size="small"] { --w: 56px; --h: 5px; --vg: 4px; }
+.yaoGlyph[data-size="medium"] { --w: 92px; --h: 8px; --vg: 7px; }
+.yaoGlyph[data-size="large"] { --w: 132px; --h: 11px; --vg: 10px; }
+.yaoGlyph[data-size="hero"] { --w: 264px; --h: 19px; --vg: 16px; }
+
+.yaoGlyphLine {
+  display: flex;
+  justify-content: center;
+  gap: calc(var(--w) * 0.14);
+  height: var(--h);
+}
+
+.yaoGlyphLine i {
+  height: 100%;
+  border-radius: calc(var(--h) * 0.32);
+  background: linear-gradient(180deg, #fff1cb 0%, #e8bb66 42%, #ba852f 74%, #875720 100%);
+  box-shadow:
+    0 0 calc(var(--h) * 1.5) rgba(226, 168, 74, 0.45),
+    inset 0 1px 0 rgba(255, 246, 218, 0.72);
+}
+
+.yaoGlyphLine[data-type="yang"] i { width: 100%; }
+.yaoGlyphLine[data-type="yin"] i { width: calc(var(--w) * 0.43); }
+
+.yaoGlyphLine[data-moving="true"] i {
+  background: linear-gradient(180deg, #ffe1af, #ea7330 55%, #b5371a);
+  box-shadow: 0 0 calc(var(--h) * 2.2) rgba(216, 82, 31, 0.72);
+}
+
+.yaoGlyphEmpty {
+  color: rgba(202, 153, 72, 0.4);
+  font-size: 18px;
+  text-align: center;
+}
+
+.relationStack {
+  display: grid;
+  gap: 0;
+  padding: 10px 18px 0;
+}
+
+.relationItem {
+  display: grid;
+  grid-template-columns: 104px 1fr;
+  align-items: center;
+  min-height: 104px;
+  gap: 18px;
+  border-bottom: 1px solid rgba(202, 153, 72, 0.14);
+}
+
+.relationItem span {
+  display: block;
+  margin-bottom: 6px;
+  color: rgba(237, 190, 103, 0.72);
+  font-size: 13px;
+}
+
+.relationItem strong {
+  display: block;
+  color: rgba(249, 232, 194, 0.9);
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.movingSummary {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 18px 22px 24px;
+  color: rgba(241, 225, 192, 0.76);
+}
+
+.movingSummary span {
+  color: rgba(237, 190, 103, 0.72);
+}
+
+.movingSummary strong {
+  color: rgba(255, 231, 185, 0.94);
+  font-weight: 600;
+}
+
+.hexagramGlyph {
+  display: inline-grid;
+  place-items: center;
+  flex: 0 0 auto;
+  background-repeat: no-repeat;
+  image-rendering: auto;
+  filter: drop-shadow(0 0 10px rgba(216, 154, 58, 0.22));
+}
+
+.hexagramGlyph[data-size="small"] {
+  width: 48px;
+  height: 48px;
+}
+
+.hexagramGlyph[data-size="medium"] {
+  width: 72px;
+  height: 72px;
+}
+
+.hexagramGlyph[data-size="large"] {
+  width: 112px;
+  height: 112px;
+}
+
+.emptyGlyph {
+  color: rgba(202, 153, 72, 0.38);
+  font-size: 18px;
+}
+
+.castButton {
+  position: absolute;
+  left: 50%;
+  bottom: 54px;
+  z-index: 8;
+  transform: translateX(-50%);
+  height: 50px;
+  min-width: 172px;
+  padding: 0 28px;
+  border: 1px solid rgba(197, 64, 42, 0.7);
+  border-radius: 8px;
+  background:
+    linear-gradient(180deg, rgba(148, 56, 31, 0.92), rgba(75, 24, 14, 0.92)),
+    #531a0e;
+  color: rgba(255, 235, 198, 0.96);
+  font: inherit;
+  font-size: 19px;
+  font-weight: 600;
+  cursor: pointer;
+  box-shadow:
+    0 14px 38px rgba(0, 0, 0, 0.5),
+    0 0 34px rgba(197, 64, 42, 0.28),
+    inset 0 1px 0 rgba(255, 220, 170, 0.2);
+  transition: transform 180ms ease, opacity 180ms ease, border-color 180ms ease;
+  overflow: hidden;
+}
+
+.castButton::before {
+  content: "";
+  position: absolute;
+  inset: -70% -36%;
+  pointer-events: none;
+  background: linear-gradient(110deg, transparent 34%, rgba(255, 230, 166, 0.36) 48%, transparent 62%);
+  transform: translateX(-72%) rotate(8deg);
+  transition: transform 620ms cubic-bezier(.2,.7,.2,1);
+}
+
+.castButton:hover:not(:disabled) {
+  transform: translateX(-50%) translateY(-2px);
+  border-color: rgba(255, 180, 104, 0.86);
+}
+
+.castButton:hover:not(:disabled)::before {
+  transform: translateX(72%) rotate(8deg);
+}
+
+.castButton:focus-visible,
+.drawerHandle:focus-visible,
+.hexagramCell:focus-visible {
+  outline: 2px solid rgba(255, 210, 130, 0.9);
+  outline-offset: 3px;
+}
+
+.castButton:disabled {
+  cursor: not-allowed;
+  opacity: 0.54;
+}
+
+.castButton[data-drawer-open="true"] {
+  opacity: 0;
+  pointer-events: none;
+  transform: translateX(-50%) translateY(12px);
+}
+
+/* right-side entry to the 解卦 (青铜卦书) reading page — shows after a cast */
+.openReadingButton {
+  position: absolute;
+  right: clamp(20px, 3.4vw, 64px);
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 8;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 6px;
+  width: clamp(200px, 17vw, 248px);
+  padding: 18px 20px;
+  cursor: pointer;
+  text-align: left;
+  font: inherit;
+  border: 1px solid rgba(202, 153, 72, 0.42);
+  border-radius: 10px;
+  background:
+    radial-gradient(circle at 50% 0%, rgba(211, 151, 62, 0.16), transparent 46%),
+    linear-gradient(180deg, rgba(28, 18, 9, 0.92), rgba(8, 6, 4, 0.94));
+  box-shadow: 0 16px 44px rgba(0, 0, 0, 0.5), inset 0 0 0 1px rgba(255, 220, 150, 0.06);
+  transition: transform 200ms ease, border-color 200ms ease, box-shadow 200ms ease;
+  animation: openReadingIn 600ms cubic-bezier(0.2, 0.8, 0.2, 1) both;
+}
+.openReadingButton:hover {
+  transform: translateY(-50%) translateX(-3px);
+  border-color: rgba(226, 168, 74, 0.75);
+  box-shadow: 0 20px 52px rgba(0, 0, 0, 0.55), 0 0 30px rgba(197, 120, 50, 0.28);
+}
+.openReadingName {
+  font-size: clamp(24px, 2vw, 30px);
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  color: #f8e4a4;
+  text-shadow: 0 0 18px rgba(226, 168, 74, 0.5);
+}
+.openReadingCta {
+  font-size: 13px;
+  letter-spacing: 0.1em;
+  color: rgba(228, 198, 138, 0.78);
+}
+
+@keyframes openReadingIn {
+  from { opacity: 0; transform: translateY(-50%) translateX(16px); }
+  to { opacity: 1; transform: translateY(-50%) translateX(0); }
+}
+
+.hexagramDrawer {
+  position: absolute;
+  left: 50%;
+  bottom: 0;
+  z-index: 7;
+  width: min(960px, calc(100% - 48px));
+  max-height: 48px;
+  overflow: hidden;
+  transform: translateX(-50%);
+  border: 1px solid rgba(202, 153, 72, 0.32);
+  border-bottom: 0;
+  border-radius: 8px 8px 0 0;
+  background:
+    linear-gradient(180deg, rgba(12, 8, 4, 0.94), rgba(3, 2, 1, 0.94)),
+    rgba(4, 3, 2, 0.92);
+  box-shadow: 0 -20px 58px rgba(0, 0, 0, 0.55);
+  pointer-events: auto;
+  transition: max-height 420ms cubic-bezier(0.22, 1, 0.36, 1);
+  backdrop-filter: blur(16px);
+}
+
+.hexagramDrawer[data-open="true"] {
+  max-height: min(394px, 62dvh);
+}
+
+.drawerHandle {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  width: 100%;
+  height: 48px;
+  border: 0;
+  border-bottom: 1px solid rgba(202, 153, 72, 0.16);
+  background: transparent;
+  color: rgba(237, 190, 103, 0.95);
+  font: inherit;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.drawerHandle span {
+  color: rgba(198, 62, 40, 0.9);
+  transform: translateY(-1px);
+}
+
+.hexagramGrid {
+  display: grid;
+  grid-template-columns: repeat(8, minmax(72px, 1fr));
+  gap: 8px;
+  max-height: 314px;
+  padding: 14px 18px 22px;
+  overflow: auto;
+}
+
+.hexagramCell {
+  display: grid;
+  place-items: center;
+  min-height: 78px;
+  padding: 8px 6px;
+  border: 1px solid rgba(202, 153, 72, 0.18);
+  border-radius: 8px;
+  background: rgba(255, 235, 190, 0.035);
+  color: rgba(245, 225, 184, 0.78);
+  font: inherit;
+  font-size: 11px;
+  cursor: pointer;
+}
+
+.hexagramCell[data-current="true"] {
+  border-color: rgba(198, 62, 40, 0.78);
+  background: rgba(100, 27, 16, 0.28);
+  box-shadow: inset 0 0 18px rgba(198, 62, 40, 0.18);
+}
+
+.hexagramCell span:last-child {
+  display: block;
+  margin-top: 4px;
+  white-space: nowrap;
+}
+
+.statusToast {
+  position: absolute;
+  left: 50%;
+  top: 24px;
+  z-index: 9;
+  transform: translateX(-50%);
+  max-width: min(620px, calc(100% - 40px));
+  padding: 10px 14px;
+  border: 1px solid rgba(198, 62, 40, 0.5);
+  border-radius: 8px;
+  background: rgba(20, 5, 3, 0.9);
+  color: rgba(255, 220, 190, 0.94);
+  font-size: 13px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .entryVideo,
+  .hexagramDrawer,
+  .castButton {
+    transition: none;
+  }
+}
+
+@media (max-width: 1280px) {
+  .uiLayer {
+    grid-template-columns: minmax(214px, 254px) minmax(360px, 1fr) minmax(214px, 254px);
+    gap: 16px;
+    padding: 22px 24px 102px;
+  }
+
+  .panelHeader {
+    padding: 18px 18px 14px;
+  }
+
+  .panelHeader h2 {
+    font-size: 19px;
+  }
+
+  .yaoRow {
+    grid-template-columns: 38px minmax(80px, 1fr) 62px;
+    min-height: 50px;
+    gap: 9px;
+  }
+
+  .relationItem {
+    grid-template-columns: 48px 1fr;
+    min-height: 92px;
+  }
+}
+
+@media (max-height: 720px) {
+  .uiLayer {
+    padding-top: 18px;
+  }
+
+  .panelText {
+    display: none;
+  }
+
+  .hexagramGrid {
+    max-height: 226px;
+  }
+}
+
+@media (max-width: 980px) {
+  .uiLayer {
+    grid-template-columns: 1fr;
+    grid-template-rows: auto 1fr auto;
+    padding: 14px 10px 118px;
+  }
+
+  .leftSafeZone,
+  .rightSafeZone {
+    justify-self: stretch;
+    align-self: unset;
+    max-height: 22dvh;
+    overflow: auto;
+  }
+
+  .centerSafeZone {
+    display: block;
+    min-height: 34dvh;
+  }
+
+  .panelHeader h2 {
+    font-size: 17px;
+  }
+
+  .relationStack {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 8px;
+    padding: 12px 14px 0;
+  }
+
+  .relationItem {
+    grid-template-columns: 1fr;
+    justify-items: center;
+    min-height: 88px;
+    gap: 4px;
+    text-align: center;
+    border: 1px solid rgba(202, 153, 72, 0.12);
+    border-radius: 8px;
+  }
+
+  .movingSummary {
+    padding: 12px 18px 16px;
+  }
+
+  .panelText {
+    display: none;
+  }
+
+  .hexagramDrawer {
+    width: calc(100% - 20px);
+  }
+
+  .hexagramGrid {
+    grid-template-columns: repeat(4, minmax(60px, 1fr));
+    max-height: 42dvh;
+  }
+}
+
+@media (max-width: 520px) {
+  .uiLayer {
+    gap: 8px;
+    padding: 10px 8px 140px;
+  }
+
+  .leftSafeZone {
+    max-height: 22dvh;
+  }
+
+  .rightSafeZone {
+    max-height: 19dvh;
+  }
+
+  .centerSafeZone {
+    min-height: 36dvh;
+  }
+
+  .yaoList {
+    padding: 8px 12px 0;
+  }
+
+  .yaoRow {
+    grid-template-columns: 38px minmax(68px, 1fr);
+    min-height: 42px;
+  }
+
+  .yaoMeta {
+    display: none;
+  }
+
+  .castButton {
+    bottom: 54px;
+    height: 44px;
+    min-width: 144px;
+    font-size: 16px;
+  }
+
+  .hexagramDrawer {
+    max-height: 44px;
+  }
+
+  .hexagramDrawer[data-open="true"] {
+    max-height: 62dvh;
+  }
+
+  .drawerHandle {
+    height: 44px;
+  }
+}
+
+/* v7 — gate tooltip + interaction hint */
+.interactionHint {
+  position: absolute;
+  left: 50%;
+  bottom: 18px;
+  transform: translateX(-50%);
+  z-index: 6;
+  pointer-events: none;
+  font-size: 12.5px;
+  letter-spacing: 0.32em;
+  color: rgba(228, 198, 138, 0.62);
+  text-shadow: 0 0 14px rgba(0, 0, 0, 0.8);
+  white-space: nowrap;
+}
+
+.gateTooltip {
+  position: fixed;
+  z-index: 7;
+  pointer-events: none;
+  transform: translate(18px, -50%);
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  padding: 10px 14px;
+  min-width: 96px;
+  border: 1px solid rgba(201, 147, 61, 0.42);
+  border-radius: 4px;
+  background: linear-gradient(160deg, rgba(28, 18, 9, 0.92), rgba(10, 6, 3, 0.94));
+  box-shadow: 0 6px 26px rgba(0, 0, 0, 0.6), inset 0 0 18px rgba(201, 147, 61, 0.12);
+  opacity: 0;
+  transition: opacity 160ms ease;
+  backdrop-filter: blur(2px);
+}
+
+.gateTooltip[data-visible="true"] {
+  opacity: 1;
+}
+
+.gateTooltipName {
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+  font-size: 26px;
+  font-weight: 600;
+  color: rgba(245, 214, 150, 0.96);
+  line-height: 1;
+}
+
+.gateTooltipName i {
+  font-style: normal;
+  font-size: 13px;
+  letter-spacing: 0.2em;
+  color: rgba(206, 120, 58, 0.9);
+}
+
+.gateTooltipMeaning {
+  font-size: 12px;
+  letter-spacing: 0.14em;
+  color: rgba(228, 198, 138, 0.7);
+}
+
+/* v8 — 成卦能量绽放 reveal overlay (upper blank area) */
+.revealOverlay {
+  position: absolute;
+  top: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 6;
+  width: min(720px, 78vw);
+  height: 30vh;
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  padding-top: 0.8vh;
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity 700ms ease;
+}
+
+.revealOverlay[data-active="true"] {
+  opacity: 1;
+}
+
+.revealInner {
+  position: relative;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+}
+
+.revealName {
+  font-size: clamp(26px, 3.0vw, 42px);
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  color: #f8e4a4;
+  text-shadow: 0 0 26px rgba(226, 168, 74, 0.8), 0 0 66px rgba(216, 82, 31, 0.45), 0 2px 4px rgba(0, 0, 0, 0.6);
+  animation: revealNameIn 1100ms cubic-bezier(0.2, 0.8, 0.2, 1) both;
+}
+
+.revealGlyph {
+  filter: drop-shadow(0 0 22px rgba(226, 168, 74, 0.5));
+  animation: revealGlyphIn 1000ms cubic-bezier(0.2, 0.8, 0.2, 1) both;
+}
+
+.revealRays {
+  position: absolute;
+  left: 50%;
+  top: 30%;
+  width: 52vmin;
+  height: 52vmin;
+  margin-left: -26vmin;
+  margin-top: -26vmin;
+  border-radius: 50%;
+  background: conic-gradient(from 0deg,
+    rgba(255, 214, 130, 0.22) 0deg, transparent 9deg,
+    transparent 36deg, rgba(255, 214, 130, 0.16) 45deg, transparent 54deg,
+    transparent 81deg, rgba(255, 196, 110, 0.2) 90deg, transparent 99deg,
+    transparent 126deg, rgba(255, 214, 130, 0.16) 135deg, transparent 144deg,
+    transparent 171deg, rgba(255, 214, 130, 0.22) 180deg, transparent 189deg,
+    transparent 216deg, rgba(255, 214, 130, 0.16) 225deg, transparent 234deg,
+    transparent 261deg, rgba(255, 196, 110, 0.2) 270deg, transparent 279deg,
+    transparent 306deg, rgba(255, 214, 130, 0.16) 315deg, transparent 324deg,
+    transparent 351deg, rgba(255, 214, 130, 0.22) 360deg);
+  mix-blend-mode: screen;
+  opacity: 0;
+  animation: revealRaysSpin 26s linear infinite, revealRaysIn 1500ms ease-out forwards;
+}
+
+.revealRing {
+  position: absolute;
+  left: 50%;
+  top: 30%;
+  transform: translate(-50%, -50%);
+  width: 40px;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  border: 1px solid rgba(255, 206, 120, 0.55);
+  box-shadow: 0 0 40px rgba(216, 82, 31, 0.5), inset 0 0 30px rgba(226, 168, 74, 0.3);
+  animation: revealRingExpand 1700ms ease-out both;
+}
+
+.revealRing[data-delay="true"] {
+  animation-delay: 280ms;
+  border-color: rgba(216, 82, 31, 0.5);
+}
+
+@keyframes revealNameIn {
+  from { opacity: 0; transform: scale(0.62); filter: blur(16px); }
+  to { opacity: 1; transform: scale(1); filter: blur(0); }
+}
+
+@keyframes revealGlyphIn {
+  from { opacity: 0; transform: translateY(10px) scale(0.82); }
+  to { opacity: 1; transform: translateY(0) scale(1); }
+}
+
+@keyframes revealRaysIn {
+  to { opacity: 0.55; }
+}
+
+@keyframes revealRaysSpin {
+  to { transform: rotate(360deg); }
+}
+
+@keyframes revealRingExpand {
+  0% { width: 30px; opacity: 0.9; }
+  100% { width: 480px; opacity: 0; }
+}
+
+/* v8 — fixed upright bagua names on a TRUE CIRCLE around the wheel (static DOM).
+   --dx/--dy (in vmin) are the per-name circular offsets from the wheel's screen centre;
+   equal-magnitude vmin offsets => a real circle regardless of viewport aspect. */
+.wheelNamesRing {
+  position: absolute;
+  inset: 0;
+  z-index: 4;
+  pointer-events: none;
+}
+
+.wheelName {
+  position: absolute;
+  left: 50%;
+  top: 49.5%;
+  --dx: 0px;
+  --dy: 0px;
+  transform: translate(-50%, -50%) translate(var(--dx), var(--dy));
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  line-height: 1;
+  transition: filter 200ms ease, transform 200ms ease;
+  filter: drop-shadow(0 2px 3px rgba(0, 0, 0, 0.7));
+}
+
+.wheelNameChar {
+  font-size: clamp(20px, 2.0vw, 30px);
+  font-weight: 700;
+  color: #f3dca0;
+  text-shadow: 0 0 14px rgba(226, 168, 74, 0.7), 0 0 30px rgba(216, 82, 31, 0.32);
+}
+
+.wheelNameEl {
+  margin-top: 3px;
+  font-size: 11px;
+  letter-spacing: 0.24em;
+  color: rgba(206, 150, 86, 0.82);
+}
+
+.wheelName[data-hot="true"] {
+  transform: translate(-50%, -50%) translate(var(--dx), var(--dy)) scale(1.12);
+}
+
+.wheelName[data-hot="true"] .wheelNameChar {
+  color: #ffe9bd;
+  text-shadow: 0 0 18px rgba(244, 180, 90, 0.95), 0 0 40px rgba(216, 82, 31, 0.55);
+}
